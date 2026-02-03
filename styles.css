@@ -1,0 +1,136 @@
+body {
+  background-color: rgb(193, 193, 193);
+  font-family: "Times New Roman", Times, serif;
+  margin-top: 6rem;
+  margin-bottom: 3rem;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+#title {
+  margin-bottom: 3rem;
+}
+
+.links:hover {
+  color: black;
+}
+
+article > h1 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+#heading {
+  width: 100%;
+  margin-left: -5%;
+  margin-right: -5%;
+  background-color: rgb(0, 0, 8);
+  color: white;
+  text-align: center;
+}
+
+.image-container {
+  display: flex;
+  gap: 15px;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 3rem;
+  max-width: 25%;
+}
+
+.slide {
+  border-radius: 15px;
+  animation: blink 3s linear infinite;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+header > img {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+h2 {
+  text-align: center;
+}
+
+#custom_pic {
+  /* 1. Centering Logic */
+  display: block; /* Separates image from text line */
+  margin: 20px auto; /* Centers it & adds space above/below */
+
+  /* 2. Rounding Logic */
+  width: 300px; /* Set a specific size */
+  height: 300px; /* Keep height/width same for a circle */
+  object-fit: inherit; /* Prevents the photo from looking squashed */
+  border-radius: 10%; /* Makes it a perfect circle */
+}
+
+#custom_pic:hover {
+  filter: drop-shadow(0 0 15px black);
+}
+
+article {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.article {
+  font-family: "Cormorant Garamond", serif;
+}
+
+#hours {
+  display: inline;
+  list-style: none;
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+
+footer div {
+  margin-top: 5%;
+  flex: 2;
+}
+#copyright {
+  text-align: center;
+  margin-left: 80px;
+}
+
+img {
+  color: black;
+  max-width: 75%;
+  display: block;
+}
